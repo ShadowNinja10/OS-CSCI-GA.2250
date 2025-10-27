@@ -1,0 +1,2 @@
+rm -f io *~
+g++ -g io.cpp -o io

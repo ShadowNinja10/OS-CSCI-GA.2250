@@ -1,0 +1,2 @@
+rm -f sched *~
+g++ -g scheduler.cpp -o sched

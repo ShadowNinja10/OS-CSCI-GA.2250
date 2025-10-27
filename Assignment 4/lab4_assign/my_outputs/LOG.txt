@@ -1,0 +1,1 @@
+gradeit.sh . my_outputs my_outputs/LOG.txt
